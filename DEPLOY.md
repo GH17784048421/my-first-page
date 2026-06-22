@@ -1,6 +1,12 @@
 # 最简单网页部署流程
 
-本项目只有一个 `index.html` 文件，属于静态网页。最省事的上线方式是上传到 Netlify Drop；如果你以后要持续更新，建议使用 GitHub Pages 或 Vercel。
+本项目只有一个 `index.html` 文件，属于静态网页。当前 GitHub 仓库是：
+
+```text
+https://github.com/GH17784048421/my-first-page.git
+```
+
+最推荐的上线方式是 GitHub Pages，因为你已经有 GitHub 仓库。也可以使用 Netlify Drop 或 Vercel。
 
 ## 方式一：Netlify Drop，最快
 
@@ -16,7 +22,7 @@
 
 1. 安装 Git：https://git-scm.com/downloads
 2. 注册或登录 GitHub：https://github.com
-3. 在 GitHub 新建一个仓库，例如 `my-first-page`。
+3. 在 GitHub 新建一个仓库，例如 `my-first-page`。你现在已经有这个仓库，可以直接使用。
 4. 在本项目目录执行：
 
 ```bash
@@ -24,7 +30,7 @@ git init
 git add .
 git commit -m "Create first page"
 git branch -M main
-git remote add origin https://github.com/你的用户名/my-first-page.git
+git remote add origin https://github.com/GH17784048421/my-first-page.git
 git push -u origin main
 ```
 
@@ -34,7 +40,7 @@ git push -u origin main
 8. 等待 1 到 3 分钟，GitHub 会生成访问地址，通常是：
 
 ```text
-https://你的用户名.github.io/my-first-page/
+https://gh17784048421.github.io/my-first-page/
 ```
 
 以后更新时：
@@ -44,6 +50,8 @@ git add .
 git commit -m "Update page"
 git push
 ```
+
+如果当前终端推送 GitHub 时出现 `Connection was reset`，说明是网络链路问题。可以换网络、打开代理，或直接在 GitHub 仓库页面点击 `Add file` -> `Upload files`，上传 `.gitignore`、`DEPLOY.md`、`index.html` 这三个文件后再开启 Pages。
 
 ## 方式三：Vercel，适合以后扩展成前端项目
 
